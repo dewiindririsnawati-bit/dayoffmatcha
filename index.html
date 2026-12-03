@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="dayoffmatcha: matcha creamy premium untuk menemani waktu santaimu."
+    />
+    <title>dayoffmatcha | Juskita</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Feather Icons-->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- My Style -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar start -->
+    <nav class="navbar">
+      <a href="#home" class="navbar-logo">dayoff<span>matcha</span>.</a>
+
+      <div class="navbar-links">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="navbar-icons">
+        <a href="#" id="serch" aria-label="Cari menu"
+          ><i data-feather="search"></i
+        ></a>
+        <a href="#" id="shopping-cart" aria-label="Keranjang">
+          <i data-feather="shopping-cart"></i>
+          <span id="cart-count" class="cart-count">0</span>
+        </a>
+        <a href="#" id="hamburger-menu" aria-label="Menu"
+          ><i data-feather="menu"></i
+        ></a>
+      </div>
+    </nav>
+    <!-- Navbar end -->
+
+    <!-- Hero Section start -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>Mari Nikmati<br />Segelas <span>matcha</span></h1>
+        <p>
+          Waktunya rehat sejenak. Satu gelas matcha creamy, racikan premium yang
+          bikin harimu terasa seperti hari libur.
+        </p>
+        <a href="#menu" class="cta">Beli Sekarang</a>
+      </div>
+    </section>
+    <!-- Hero Section end -->
+
+    <!-- About Section start -->
+    <section id="about" class="about">
+      <h2><span>Tentang</span> Kami</h2>
+
+      <div class="row">
+        <div class="about-img">
+          <img src="img/tentang-kami.jpg.png" alt="Tentang Kami" />
+        </div>
+
+        <div class="content">
+          <h3>Kenapa memilih matcha kami?</h3>
+          <p>
+            Setiap gelas dayoffmatcha dibuat dari bubuk matcha premium asal
+            Jepang, diseduh langsung menggunakan chasen tradisional untuk
+            menjaga rasa dan aroma otentiknya.
+          </p>
+          <p>
+            Kami percaya secangkir matcha yang baik bukan cuma soal rasa, tapi
+            juga soal momen. Nikmati waktu istirahatmu, seolah setiap tegukan
+            adalah hari libur kecil di tengah hari yang sibuk.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- About Section end -->
+
+    <!-- Menu Section start -->
+    <section id="menu" class="menu">
+      <h2><span>Menu</span> Kami</h2>
+      <p>
+        Pilihan matcha premium dengan racikan creamy khas dayoffmatcha, siap
+        menemani waktu santaimu kapan saja. Klik menu untuk lihat detailnya.
+      </p>
+
+      <div class="filter-bar" id="filter-bar">
+        <button class="filter-btn active" data-cat="semua">Semua</button>
+        <button class="filter-btn" data-cat="minuman">Minuman</button>
+        <button class="filter-btn" data-cat="dessert">Dessert</button>
+      </div>
+
+      <!-- Kartu menu dibuat otomatis oleh js/app.js (daftar PRODUCTS) -->
+      <div class="row" id="menu-grid"></div>
+    </section>
+    <!-- Menu Section end -->
+
+    <!-- Contact Section start -->
+    <section id="contact" class="contact">
+      <h2><span>Kontak</span> Kami</h2>
+      <p>
+        Ada pertanyaan atau mau pesan langsung? Isi form di bawah ini, tim kami
+        akan segera menghubungimu kembali.
+      </p>
+
+      <div class="row">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126904.25537790271!2d106.70831249999999!3d-6.29550305!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69fab10419c095%3A0x8706481c2c4aafe4!2sTangerang%20Selatan%2C%20Kota%20Tangerang%20Selatan%2C%20Banten!5e0!3m2!1sid!2sid!4v1785240420777!5m2!1sid!2sid"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          class="map"
+        ></iframe>
+
+        <form id="contact-form">
+          <div class="input-group">
+            <i data-feather="user"></i>
+            <input type="text" name="nama" placeholder="nama" required />
+          </div>
+          <div class="input-group">
+            <i data-feather="mail"></i>
+            <input type="email" name="email" placeholder="email" required />
+          </div>
+          <div class="input-group">
+            <i data-feather="phone"></i>
+            <input
+              type="tel"
+              name="hp"
+              placeholder="no hp"
+              pattern="[0-9+\- ]{8,15}"
+              required
+            />
+          </div>
+          <button type="submit" class="btn">kirim pesan</button>
+        </form>
+      </div>
+    </section>
+    <!-- Contact Section end -->
+
+    <!-- Footer start -->
+    <footer>
+      <div class="social">
+        <a href="#" aria-label="Instagram"><i data-feather="instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i data-feather="twitter"></i></a>
+        <a href="#" aria-label="Facebook"><i data-feather="facebook"></i></a>
+      </div>
+
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="credit">
+        <p>Created by <a href="#">indririsnawati</a>. | &copy; 2026.</p>
+      </div>
+    </footer>
+    <!-- Footer end -->
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+      <div class="search-box">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Cari menu matcha..."
+        />
+        <a href="#" id="close-search">&times;</a>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+
+    <!-- Cart Panel -->
+    <div class="cart-panel" id="cart-panel">
+      <div class="cart-header">
+        <h3>Keranjang</h3>
+        <a href="#" id="close-cart">&times;</a>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-footer">
+        <div class="cart-total">Total: <span id="cart-total">IDR 0</span></div>
+        <a href="#" class="btn cart-checkout">Checkout</a>
+      </div>
+    </div>
+    <div class="overlay-bg" id="overlay-bg"></div>
+
+    <!-- Detail produk & notifikasi -->
+    <div class="modal" id="modal"></div>
+    <div class="modal" id="checkout"></div>
+    <div class="toast" id="toast" role="status"></div>
+
+    <script>
+      // ====== PENGATURAN ======
+      const WA_NUMBER = "6281234567890"; // GANTI dengan nomor WhatsApp tokomu (format 62...)
+      const CART_KEY = "dayoffmatcha-cart-v2";
+
+      const PRODUCTS = [
+        {
+          id: 1,
+          name: "Matcha Latte",
+          price: 25000,
+          img: "img/1.png",
+          cat: "minuman",
+          desc: "Matcha premium Jepang dengan susu creamy, disajikan dingin.",
+        },
+        {
+          id: 2,
+          name: "Strawberry Matcha",
+          price: 28000,
+          img: "img/2.png",
+          cat: "minuman",
+          desc: "Perpaduan matcha dan strawberry segar yang manis-asam.",
+        },
+        {
+          id: 3,
+          name: "Matcha Caramel",
+          price: 28000,
+          img: "img/3.png",
+          cat: "minuman",
+          desc: "Matcha creamy dengan saus karamel yang gurih manis.",
+        },
+        {
+          id: 6,
+          name: "Cheesecake Matcha",
+          price: 20000,
+          img: "img/6.png",
+          cat: "dessert",
+          desc: "Cheesecake lembut dengan lapisan matcha di atasnya.",
+        },
+        {
+          id: 7,
+          name: "Mille Crepe Matcha",
+          price: 22000,
+          img: "img/7.png",
+          cat: "dessert",
+          desc: "Lapisan crepe tipis dan krim matcha, dibuat berlapis-lapis.",
+        },
+        {
+          id: 8,
+          name: "Strawberry Matcha Cake",
+          price: 24000,
+          img: "img/8.png",
+          cat: "dessert",
+          desc: "Kue matcha dengan potongan strawberry segar.",
+        },
+      ];
+
+      // ====== HELPER ======
+      const $ = (s) => document.querySelector(s);
+      const rp = (n) => "IDR " + n.toLocaleString("id-ID");
+      const rpK = (n) => "IDR " + n / 1000 + "K";
+      const byId = (id) => PRODUCTS.find((p) => p.id === Number(id));
+
+      const cartPanel = $("#cart-panel");
+      const searchOverlay = $("#search-overlay");
+      const overlayBg = $("#overlay-bg");
+      const modal = $("#modal");
+      const toastEl = $("#toast");
+      const checkoutEl = $("#checkout");
+
+      let cart = [];
+      try {
+        cart = JSON.parse(localStorage.getItem(CART_KEY)) || [];
+      } catch {
+        cart = [];
+      }
+      cart = cart
+        .filter((i) => byId(i.id))
+        .map((i) => ({ ...i, key: i.key || String(i.id) }));
+
+      // Pilihan kustomisasi minuman (ubah nama / tambahan harga di sini)
+      const OPTIONS = {
+        size: { label: "Ukuran", list: { Regular: 0, Large: 5000 } },
+        sugar: {
+          label: "Level manis",
+          list: { "Manis normal": 0, "Kurang manis": 0, "Tanpa gula": 0 },
+        },
+        ice: {
+          label: "Es batu",
+          list: { "Es normal": 0, "Sedikit es": 0, "Tanpa es": 0 },
+        },
+        top: {
+          label: "Topping",
+          list: { Boba: 5000, "Cheese foam": 6000, "Extra matcha": 5000 },
+        },
+      };
+      // Harga satuan = harga menu + ukuran + topping
+      const unit = (i) => {
+        let n = byId(i.id).price;
+        if (i.opts) {
+          n += OPTIONS.size.list[i.opts.size] || 0;
+          i.opts.tops.forEach((t) => (n += OPTIONS.top.list[t] || 0));
+        }
+        return n;
+      };
+      const optText = (i) =>
+        i.opts
+          ? [i.opts.size, i.opts.sugar, i.opts.ice, ...i.opts.tops]
+              .filter(Boolean)
+              .join(", ")
+          : "";
+      const cartTotal = () => cart.reduce((s, i) => s + unit(i) * i.qty, 0);
+
+      // ====== TOAST ======
+      let toastTimer;
+      function toast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2200);
+      }
+
+      // ====== PANEL ======
+      function closeAll() {
+        [cartPanel, searchOverlay, modal, checkoutEl, overlayBg].forEach((el) =>
+          el.classList.remove("active"),
+        );
+      }
+      function openPanel(panel) {
+        closeAll();
+        panel.classList.add("active");
+        overlayBg.classList.add("active");
+      }
+
+      // ====== MENU ======
+      function renderMenu(cat = "semua") {
+        $("#menu-grid").innerHTML = PRODUCTS.filter(
+          (p) => cat === "semua" || p.cat === cat,
+        )
+          .map(
+            (p) => `
+    <div class="menu-card">
+      <img src="${p.img}" alt="${p.name}" class="menu-card-img" data-detail="${p.id}" />
+      <h3 class="menu-card-title" data-detail="${p.id}">- ${p.name}</h3>
+      <p class="menu-card-price">${rpK(p.price)}</p>
+      <button class="add-to-cart-btn" data-add="${p.id}">${p.cat === "minuman" ? "+ Pilih" : "+ Tambah"}</button>
+    </div>`,
+          )
+          .join("");
+      }
+
+      $("#filter-bar").addEventListener("click", (e) => {
+        const btn = e.target.closest(".filter-btn");
+        if (!btn) return;
+        document
+          .querySelectorAll(".filter-btn")
+          .forEach((b) => b.classList.toggle("active", b === btn));
+        renderMenu(btn.dataset.cat);
+      });
+
+      $("#menu-grid").addEventListener("click", (e) => {
+        const add = e.target.closest("[data-add]");
+        const detail = e.target.closest("[data-detail]");
+        if (add)
+          byId(add.dataset.add).cat === "minuman"
+            ? openDetail(add.dataset.add)
+            : addToCart(add.dataset.add);
+        else if (detail) openDetail(detail.dataset.detail);
+      });
+
+      // ====== KERANJANG ======
+      function save() {
+        try {
+          localStorage.setItem(CART_KEY, JSON.stringify(cart));
+        } catch {}
+        renderCart();
+      }
+
+      function addToCart(id, qty = 1, opts = null) {
+        id = Number(id);
+        const key = id + (opts ? "|" + optText({ opts }) : "");
+        const item = cart.find((i) => i.key === key);
+        if (item) item.qty += qty;
+        else cart.push({ id, qty, key, opts });
+        save();
+        toast(`${byId(id).name} masuk keranjang`);
+      }
+
+      function changeQty(key, d) {
+        const item = cart.find((i) => i.key === key);
+        if (!item) return;
+        item.qty += d;
+        if (item.qty <= 0) cart = cart.filter((i) => i !== item);
+        save();
+      }
+
+      function renderCart() {
+        $("#cart-count").textContent = cart.reduce((s, i) => s + i.qty, 0);
+        const el = $("#cart-items");
+        if (!cart.length) {
+          el.innerHTML =
+            '<p class="cart-empty">Keranjang masih kosong. Pilih menu favoritmu dulu ya.</p>';
+          $("#cart-total").textContent = "IDR 0";
+          return;
+        }
+        el.innerHTML = cart
+          .map((i) => {
+            const p = byId(i.id);
+            const o = optText(i);
+            return `
+      <div class="cart-item">
+        <div>
+          <div class="cart-item-name">${p.name}</div>
+          ${o ? `<div class="cart-item-opt">${o}</div>` : ""}
+          <div class="cart-item-price">${rp(unit(i) * i.qty)}</div>
+          <div class="qty">
+            <button data-act="dec" data-key="${i.key}" aria-label="Kurangi">−</button>
+            <span>${i.qty}</span>
+            <button data-act="inc" data-key="${i.key}" aria-label="Tambah">+</button>
+          </div>
+        </div>
+        <span class="cart-item-remove" data-act="del" data-key="${i.key}">Hapus</span>
+      </div>`;
+          })
+          .join("");
+        $("#cart-total").textContent = rp(cartTotal());
+      }
+
+      $("#cart-items").addEventListener("click", (e) => {
+        const b = e.target.closest("[data-act]");
+        if (!b) return;
+        if (b.dataset.act === "inc") changeQty(b.dataset.key, 1);
+        if (b.dataset.act === "dec") changeQty(b.dataset.key, -1);
+        if (b.dataset.act === "del") changeQty(b.dataset.key, -9999);
+      });
+
+      $("#shopping-cart").addEventListener("click", (e) => {
+        e.preventDefault();
+        openPanel(cartPanel);
+      });
+      $("#close-cart").addEventListener("click", (e) => {
+        e.preventDefault();
+        closeAll();
+      });
+
+      // ====== CHECKOUT & PEMBAYARAN ======
+      // GANTI info rekening / nomor e-wallet di bawah ini dengan milik tokomu
+      const PAYMENTS = {
+        transfer: {
+          label: "Transfer Bank",
+          info: "BCA 1234567890<br />a.n. Dayoffmatcha",
+        },
+        qris: {
+          label: "QRIS",
+          info: "Scan kode QRIS di bawah, lalu kirim bukti bayarnya.",
+        },
+        ewallet: {
+          label: "E-Wallet (GoPay / OVO / DANA)",
+          info: "0812-3456-7890<br />a.n. Dayoffmatcha",
+        },
+        cod: {
+          label: "Bayar di Tempat (COD)",
+          info: "Bayar tunai saat pesananmu diambil atau diterima.",
+        },
+      };
+      let order = null;
+
+      function openCheckout() {
+        if (!cart.length) return toast("Keranjangmu masih kosong");
+        closeAll();
+        const rows = cart
+          .map((i) => {
+            const p = byId(i.id);
+            return `<div class="co-row"><span>${p.name} x${i.qty}${optText(i) ? `<br /><small>${optText(i)}</small>` : ""}</span><span>${rp(unit(i) * i.qty)}</span></div>`;
+          })
+          .join("");
+        const pay = Object.entries(PAYMENTS)
+          .map(
+            ([k, v], n) =>
+              `<label><input type="radio" name="bayar" value="${k}" ${n ? "" : "checked"} /> ${v.label}</label>`,
+          )
+          .join("");
+        checkoutEl.innerHTML = `
+    <form class="co-box">
+      <a href="#" class="modal-close" data-close>&times;</a>
+      <h3>Checkout</h3>
+      <div>${rows}<div class="co-row co-total"><span>Total</span><span>${rp(cartTotal())}</span></div></div>
+      <input name="nama" placeholder="Nama pemesan" required />
+      <input name="hp" type="tel" placeholder="No. WhatsApp" minlength="8" required />
+      <div class="co-opts">
+        <label><input type="radio" name="kirim" value="Ambil di tempat" checked /> Ambil di tempat</label>
+        <label><input type="radio" name="kirim" value="Diantar" /> Diantar</label>
+      </div>
+      <textarea name="alamat" rows="2" placeholder="Alamat lengkap" hidden></textarea>
+      <p class="co-label">Metode pembayaran</p>
+      <div class="co-opts">${pay}</div>
+      <textarea name="catatan" rows="2" placeholder="Catatan (opsional), mis. less sugar"></textarea>
+      <button class="btn" type="submit">Buat Pesanan</button>
+    </form>`;
+        checkoutEl.classList.add("active");
+      }
+
+      function showPayment() {
+        const py = PAYMENTS[order.d.bayar];
+        checkoutEl.innerHTML = `
+    <div class="co-box">
+      <a href="#" class="modal-close" data-close>&times;</a>
+      <h3>Pesanan #${order.no}</h3>
+      <div class="co-row co-total"><span>Total bayar</span><span>${rp(order.total)}</span></div>
+      <p class="co-label">${py.label}</p>
+      <div class="co-info">${py.info}</div>
+      ${order.d.bayar === "qris" ? '<img src="img/qris.png" alt="QRIS" onerror="this.remove()" />' : ""}
+      <button class="btn" id="co-wa">${order.d.bayar === "cod" ? "Konfirmasi" : "Kirim bukti bayar"} via WhatsApp</button>
+    </div>`;
+      }
+
+      function waText(o) {
+        const d = o.d;
+        return (
+          `Halo dayoffmatcha! Pesanan #${o.no}\n${o.lines.join("\n")}\n\n` +
+          `Total: ${rp(o.total)}\nPembayaran: ${PAYMENTS[d.bayar].label}\n` +
+          `Nama: ${d.nama}\nNo. HP: ${d.hp}\nPengambilan: ${d.kirim}` +
+          (d.kirim === "Diantar" ? `\nAlamat: ${d.alamat}` : "") +
+          (d.catatan ? `\nCatatan: ${d.catatan}` : "")
+        );
+      }
+
+      checkoutEl.addEventListener("change", (e) => {
+        if (e.target.name !== "kirim") return;
+        const a = e.target.form.alamat;
+        a.hidden = e.target.value !== "Diantar";
+        a.required = !a.hidden;
+      });
+
+      checkoutEl.addEventListener("submit", (e) => {
+        e.preventDefault();
+        order = {
+          no: "DM" + Date.now().toString().slice(-6),
+          total: cartTotal(),
+          d: Object.fromEntries(new FormData(e.target)),
+          lines: cart.map((i) => {
+            const p = byId(i.id);
+            return `• ${p.name} x${i.qty}${optText(i) ? ` (${optText(i)})` : ""} = ${rp(unit(i) * i.qty)}`;
+          }),
+        };
+        showPayment();
+      });
+
+      checkoutEl.addEventListener("click", (e) => {
+        if (e.target === checkoutEl || e.target.closest("[data-close]")) {
+          e.preventDefault();
+          return closeAll();
+        }
+        if (e.target.closest("#co-wa")) {
+          window.open(
+            `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(waText(order))}`,
+            "_blank",
+          );
+          cart = [];
+          save();
+          closeAll();
+          toast("Pesanan dikirim, terima kasih!");
+        }
+      });
+
+      $(".cart-checkout").addEventListener("click", (e) => {
+        e.preventDefault();
+        openCheckout();
+      });
+
+      // Tombol "Beli Sekarang" di hero: kalau keranjang sudah isi langsung checkout, kalau kosong ke daftar menu
+      $(".cta").addEventListener("click", (e) => {
+        if (cart.length) {
+          e.preventDefault();
+          openCheckout();
+        }
+      });
+
+      // ====== DETAIL PRODUK ======
+      let detailId = null;
+      let detailQty = 1;
+
+      const optGroup = (name) =>
+        `<p class="opt-title">${OPTIONS[name].label}</p><div class="opt-list">` +
+        Object.entries(OPTIONS[name].list)
+          .map(
+            ([k, add], n) =>
+              `<label><input type="${name === "top" ? "checkbox" : "radio"}" name="${name}" value="${k}" ${name !== "top" && !n ? "checked" : ""} /> ${k}${add ? ` +${add / 1000}K` : ""}</label>`,
+          )
+          .join("") +
+        "</div>";
+
+      function detailOpts() {
+        if (byId(detailId).cat !== "minuman") return null;
+        const v = (n) =>
+          modal.querySelector(`input[name="${n}"]:checked`)?.value;
+        return {
+          size: v("size"),
+          sugar: v("sugar"),
+          ice: v("ice"),
+          tops: [...modal.querySelectorAll('input[name="top"]:checked')].map(
+            (x) => x.value,
+          ),
+        };
+      }
+
+      function updateDetailPrice() {
+        $("#m-price").textContent = rp(
+          unit({ id: detailId, opts: detailOpts() }) * detailQty,
+        );
+      }
+
+      function openDetail(id) {
+        const p = byId(id);
+        detailId = p.id;
+        detailQty = 1;
+        const opts =
+          p.cat === "minuman"
+            ? ["size", "sugar", "ice", "top"].map(optGroup).join("")
+            : "";
+        modal.innerHTML = `
+    <div class="modal-box">
+      <a href="#" class="modal-close" data-close aria-label="Tutup">&times;</a>
+      <img src="${p.img}" alt="${p.name}" />
+      <div class="modal-info">
+        <h3>${p.name}</h3>
+        <p>${p.desc}</p>
+        ${opts}
+        <strong id="m-price">${rp(p.price)}</strong>
+        <div class="qty">
+          <button data-q="-1" aria-label="Kurangi">−</button>
+          <span id="m-qty">1</span>
+          <button data-q="1" aria-label="Tambah">+</button>
+        </div>
+        <div class="modal-btns"><button class="btn btn-outline" id="m-add">Tambah ke keranjang</button><button class="btn" id="m-buy">Beli Sekarang</button></div>
+      </div>
+    </div>`;
+        closeAll();
+        modal.classList.add("active");
+        updateDetailPrice();
+      }
+
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal || e.target.closest("[data-close]")) {
+          e.preventDefault();
+          return closeAll();
+        }
+        const q = e.target.closest("[data-q]");
+        if (q) {
+          detailQty = Math.max(1, detailQty + Number(q.dataset.q));
+          $("#m-qty").textContent = detailQty;
+          updateDetailPrice();
+        }
+        const buy = e.target.closest("#m-buy");
+        if (buy || e.target.closest("#m-add")) {
+          addToCart(detailId, detailQty, detailOpts());
+          if (buy) openCheckout();
+          else closeAll();
+        }
+      });
+      modal.addEventListener("change", updateDetailPrice);
+
+      // ====== PENCARIAN ======
+      $("#serch").addEventListener("click", (e) => {
+        e.preventDefault();
+        openPanel(searchOverlay);
+        $("#search-input").focus();
+      });
+      $("#close-search").addEventListener("click", (e) => {
+        e.preventDefault();
+        closeAll();
+      });
+      overlayBg.addEventListener("click", closeAll);
+
+      $("#search-input").addEventListener("input", (e) => {
+        const kw = e.target.value.toLowerCase().trim();
+        const el = $("#search-results");
+        if (!kw) return (el.innerHTML = "");
+        const hits = PRODUCTS.filter((p) =>
+          (p.name + " " + p.cat).toLowerCase().includes(kw),
+        );
+        el.innerHTML = hits.length
+          ? hits
+              .map(
+                (p) =>
+                  `<div class="search-result-item" data-detail="${p.id}"><span>${p.name}</span><span>${rpK(p.price)}</span></div>`,
+              )
+              .join("")
+          : '<p class="search-no-result">Menu tidak ditemukan.</p>';
+      });
+
+      $("#search-results").addEventListener("click", (e) => {
+        const item = e.target.closest("[data-detail]");
+        if (item) openDetail(item.dataset.detail);
+      });
+
+      // ====== NAVBAR ======
+      const hamburger = $("#hamburger-menu");
+      const navLinks = $(".navbar-links");
+
+      hamburger.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        navLinks.classList.toggle("active");
+      });
+      document.addEventListener("click", (e) => {
+        if (!navLinks.contains(e.target) && !hamburger.contains(e.target))
+          navLinks.classList.remove("active");
+      });
+
+      // Tandai menu navbar sesuai section yang sedang dilihat
+      const links = [...document.querySelectorAll(".navbar-links a")];
+      const io = new IntersectionObserver(
+        (entries) =>
+          entries.forEach((en) => {
+            if (en.isIntersecting)
+              links.forEach((a) =>
+                a.classList.toggle(
+                  "active",
+                  a.getAttribute("href") === "#" + en.target.id,
+                ),
+              );
+          }),
+        { rootMargin: "-40% 0px -55% 0px" },
+      );
+      document.querySelectorAll("section[id]").forEach((s) => io.observe(s));
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeAll();
+          navLinks.classList.remove("active");
+        }
+      });
+
+      // ====== FORM KONTAK ======
+      $("#contact-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        toast("Terima kasih! Pesanmu sudah terkirim.");
+        e.target.reset();
+      });
+
+      // ====== MULAI ======
+      renderMenu();
+      renderCart();
+      feather.replace();
+    </script>
+  </body>
+</html>
